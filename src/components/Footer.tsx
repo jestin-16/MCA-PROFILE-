@@ -74,7 +74,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative z-10 pt-24 pb-12 overflow-hidden border-t border-amber-500/10 bg-[#040303]">
+    <footer className="footer-fonts relative z-10 pt-24 pb-12 overflow-hidden border-t border-amber-500/10 bg-[#040303]">
       {/* High-Contrast Technical Grid Pattern & Laser Sight Elements */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(245,158,11,0.01)_1px,transparent_1px),linear-gradient(to_bottom,rgba(245,158,11,0.01)_1px,transparent_1px)] bg-[size:3.5rem_3.5rem] [mask-image:radial-gradient(ellipse_65%_60%_at_50%_0%,#000_75%,transparent_100%)] pointer-events-none" />
       
@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
             whileInView={{ opacity: 1, letterSpacing: '0.28em', y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[2.5rem] sm:text-[4.5rem] md:text-[6.2rem] lg:text-[7.5rem] font-sans font-light text-center uppercase text-transparent bg-clip-text bg-gradient-to-b from-white select-none pointer-events-none tracking-[0.28em] pl-[0.28em] font-extrabold"
+            className="text-[2.5rem] sm:text-[4.5rem] md:text-[6.2rem] lg:text-[7.5rem] font-footer-display font-extrabold text-center uppercase text-transparent bg-clip-text bg-gradient-to-b from-white select-none pointer-events-none tracking-[0.28em] pl-[0.28em]"
             style={{
               backgroundImage: 'linear-gradient(to bottom, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.06) 100%)',
               textShadow: '0 0 80px rgba(245,158,11,0.06)'
